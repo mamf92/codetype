@@ -212,3 +212,12 @@ reasoning about reuse or attribution.
 needed a long hand-written brief each time, and some of them broke the
 length rule anyway; the skill is the versioned, improvable version of that
 brief.
+
+## The manager chat
+
+Work on this repo is run from one manager chat that delegates everything to
+subagents: `.claude/skills/manager/SKILL.md` is its playbook, and
+`.claude/agents/` holds the team it calls (planner, implementer,
+content-author, reviewer, browser-check), each with its model and effort
+set in its frontmatter. If you are a subagent, your brief and your agent
+definition are your instructions; don't start subagents of your own.
